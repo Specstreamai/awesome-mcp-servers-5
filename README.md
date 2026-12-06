@@ -353,6 +353,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
  - [Jobnimbus MCP Server](https://mcp.pipedream.com/app/jobnimbus) - JobNimbus saves you time and money with robust project, contact, and task management tools wrapped in a simple interface.
  - [Jooto MCP Server](https://mcp.pipedream.com/app/jooto) - Free Task & Project Management Platform
  - [Keen.io MCP Server](https://mcp.pipedream.com/app/keen_io) - "The Complete Event Data Management Solution 📊
+- [SpecStream MCP](https://specstream.ai/docs) : Hosted MCP server and API for live web search, URL extraction, and searching 13.8M+ ready CSV datasets.
 Keen is the all in one solution for event data management, from collection to application."
  - [KonfHub MCP Server](https://mcp.pipedream.com/app/konfhub) - Event Management, Registration & Ticketing Platform.
  - [Labs64 NetLicensing MCP Server](https://mcp.pipedream.com/app/labs64_netlicensing) - NetLicensing - Innovative License Management Solution
@@ -2521,7 +2522,8 @@ Natively integrate user research with minimal dev attention, privacy-first."
  - [Product Fruits MCP Server](https://mcp.pipedream.com/app/product_fruits) - User onboarding platform that brings results
  - [Productlane MCP Server](https://mcp.pipedream.com/app/productlane) - The future of Product Discovery. Exclusively for Linear.
  - [Push by Techulus MCP Server](https://mcp.pipedream.com/app/push_by_techulus) - Push offers a cross-platform solution for sending push notifications via code and no-code to deliver transactional information in real-time. Get Started for free.
- - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,  scalable, and easy to integrate
+ - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,
+ scalable, and easy to integrate
  - [Python MCP Server](https://mcp.pipedream.com/app/python) - Anything you can do in Python can be done in a Pipedream Workflow. This includes using any of the 350,000+ PyPi packages available in your Python powered workflows.
  - [Qntrl MCP Server](https://mcp.pipedream.com/app/qntrl) - Gain visibility, control and automation with an all-in-one Workflow Orchestration Software
  - [Ragic MCP Server](https://mcp.pipedream.com/app/ragic) - "Be your own data expert!
